@@ -112,6 +112,17 @@ export async function GET(request: NextRequest) {
         safeModel ? `"${safeModel}" aircraft` : null,
     ].filter((query): query is string => Boolean(query));
     
+    try {
+        for (const query of searches) {
+            const result = await searchAircraftImage(query);
+
+            if (result) {
+                return NextResponse.json(result);
+            }
+        }
+    } catch {
+        
+    };
     
 
 }
