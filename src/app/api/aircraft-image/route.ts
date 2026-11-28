@@ -112,6 +112,9 @@ export async function GET(request: NextRequest) {
         safeModel ? `"${safeModel}" aircraft` : null,
     ].filter((query): query is string => Boolean(query));
     
+    try {
+        
+    }
     
 
 }
