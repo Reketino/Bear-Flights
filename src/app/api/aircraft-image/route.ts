@@ -113,8 +113,16 @@ export async function GET(request: NextRequest) {
     ].filter((query): query is string => Boolean(query));
     
     try {
+        for (const query of searches) {
+            const result = await searchAircraftImage(query);
+
+            if (result) {
+                return NextResponse.json(result);
+            }
+        }
+    } catch {
         
-    }
+    };
     
 
 }
