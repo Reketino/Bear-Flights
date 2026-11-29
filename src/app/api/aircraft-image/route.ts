@@ -120,7 +120,12 @@ export async function GET(request: NextRequest) {
                 return NextResponse.json(result);
             }
         }
-    } catch {
+
+        return NextResponse.json(
+            { error: "No aircraft image found." },
+            { status: 404 },
+        );
+    } catch (error) {
         
     };
     
