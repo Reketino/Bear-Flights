@@ -126,7 +126,7 @@ export async function GET(request: NextRequest) {
             { status: 404 },
         );
     } catch (error) {
-        
+        console.error("Aircraft image lookup error:", error);
     };
     
 
