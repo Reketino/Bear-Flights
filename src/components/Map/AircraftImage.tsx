@@ -9,3 +9,10 @@ type Props = {
     manufacturer: string | null;
     typecode: string | null;
 };
+
+type AircraftImageData = {
+    imageUrl: string;
+    sourceUrl: string;
+    title: string;
+    license: string | null;
+};
