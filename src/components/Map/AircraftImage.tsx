@@ -16,3 +16,11 @@ type AircraftImageData = {
     title: string;
     license: string | null;
 };
+
+export default function AircraftImage({
+    model,
+    manufacturer,
+    typecode,
+}: Props) {
+    
+}
