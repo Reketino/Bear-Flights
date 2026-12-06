@@ -22,5 +22,6 @@ export default function AircraftImage({
     manufacturer,
     typecode,
 }: Props) {
-    
+    const [image, setImage] = useState<AircraftImageData | null>(null);
+    const [loading, setLoading] = useState(true);
 }
