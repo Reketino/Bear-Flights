@@ -26,6 +26,6 @@ export default function AircraftImage({
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        
+        const controller = new AbortController();
     })
 }
