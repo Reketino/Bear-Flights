@@ -27,5 +27,10 @@ export default function AircraftImage({
 
     useEffect(() => {
         const controller = new AbortController();
+
+        async function fetchImage() {
+            setLoading(true);
+            setImage(null);
+        }
     })
 }
