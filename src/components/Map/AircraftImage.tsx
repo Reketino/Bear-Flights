@@ -31,6 +31,10 @@ export default function AircraftImage({
         async function fetchImage() {
             setLoading(true);
             setImage(null);
+
+            const params = new URLSearchParams();
+
+            
         }
     })
 }
