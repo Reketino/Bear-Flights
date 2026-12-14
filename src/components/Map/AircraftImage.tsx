@@ -34,6 +34,8 @@ export default function AircraftImage({
 
             const params = new URLSearchParams();
 
+            if (model) params.set("model", model)
+
             
         }
     })
