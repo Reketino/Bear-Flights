@@ -36,6 +36,7 @@ export default function AircraftImage({
 
             if (model) params.set("model", model)
             if (manufacturer) params.set("manufacturer", manufacturer);
+            if (typecode) params.set("typecode", typecode);
 
             
         }
