@@ -38,6 +38,11 @@ export default function AircraftImage({
             if (manufacturer) params.set("manufacturer", manufacturer);
             if (typecode) params.set("typecode", typecode);
 
+            if (!model && !typecode) {
+                setLoading(false);
+                return;
+            }
+
             
         }
     })
