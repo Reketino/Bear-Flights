@@ -43,7 +43,16 @@ export default function AircraftImage({
                 return;
             }
 
-            
+            try {
+                const response = await fetch(
+                     `/api/aircraft-image?${params.toString()}`,
+                     { signal: controller.signal },
+                );
+
+
+            } catch (error) {
+
+            } 
         }
     })
 }
