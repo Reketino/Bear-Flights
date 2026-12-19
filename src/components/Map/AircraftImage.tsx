@@ -49,6 +49,11 @@ export default function AircraftImage({
                      { signal: controller.signal },
                 );
 
+                if (!response.ok) {
+                    setImage(null);
+                    return;
+                }
+
 
             } catch (error) {
 
