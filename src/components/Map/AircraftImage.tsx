@@ -55,6 +55,8 @@ export default function AircraftImage({
                 }
 
                 const data = (await response.json()) as AircraftImageData;
+
+                setImage(data);
                 
 
 
