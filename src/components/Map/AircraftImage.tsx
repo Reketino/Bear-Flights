@@ -57,11 +57,10 @@ export default function AircraftImage({
                 const data = (await response.json()) as AircraftImageData;
 
                 setImage(data);
-                
-
-
             } catch (error) {
-
+                if (error instanceof Error && error.name !== "AbortError") {
+                    
+                }
             } 
         }
     })
