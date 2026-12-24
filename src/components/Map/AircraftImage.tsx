@@ -61,7 +61,9 @@ export default function AircraftImage({
                 if (error instanceof Error && error.name !== "AbortError") {
                     console.error("Could not load aircraft image:", error);
                 }
-            } 
+            }  finally {
+                
+            }
         }
     })
 }
