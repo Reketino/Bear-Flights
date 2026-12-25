@@ -62,7 +62,9 @@ export default function AircraftImage({
                     console.error("Could not load aircraft image:", error);
                 }
             }  finally {
-                
+                if (!controller.signal.aborted) {
+                    
+                }
             }
         }
     })
