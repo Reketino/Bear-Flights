@@ -63,7 +63,7 @@ export default function AircraftImage({
                 }
             }  finally {
                 if (!controller.signal.aborted) {
-                    
+                    setLoading(false);
                 }
             }
         }
