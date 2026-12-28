@@ -69,5 +69,7 @@ export default function AircraftImage({
         }
         
         fetchImage();
+
+        return () => controller.abort();
     })
 }
