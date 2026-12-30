@@ -71,5 +71,12 @@ export default function AircraftImage({
         fetchImage();
 
         return () => controller.abort();
-    }, [model, manufacturer, typecode])
+    }, [model, manufacturer, typecode]);
+
+    return (
+        <section
+        >
+            
+        </section>
+    )
 }
