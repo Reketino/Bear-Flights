@@ -75,7 +75,7 @@ export default function AircraftImage({
 
     return (
         <section
-            aria-labelledby=""
+            aria-labelledby="aircraft-image-heading"
         >
             
         </section>
