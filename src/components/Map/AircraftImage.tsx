@@ -75,6 +75,7 @@ export default function AircraftImage({
 
     return (
         <section
+            aria-labelledby=""
         >
             
         </section>
